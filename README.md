@@ -14,7 +14,7 @@ steps:
   - name: Then install Node.js
     uses: actions/setup-node@v4
     with:
-      node-version: 20.x
+      node-version: 26.x
 
   - name: Then install dependencies
     run: npm ci
@@ -25,5 +25,5 @@ steps:
   - name: All above steps in one!
     uses: adamhamlin/checkout-node-project@v1
     with:
-      node-version: 20.x
+      node-version: 26.x
 ```
